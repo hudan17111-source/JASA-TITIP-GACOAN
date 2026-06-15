@@ -6,326 +6,277 @@
 <title>Jastip Mie Gacoan</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
-}
-
 body{
-background:#0a1f44;
-color:white;
-}
-
-header{
-background:#07152d;
-padding:25px;
-text-align:center;
-}
-
-header h1{
-color:#ffc107;
-margin-bottom:5px;
-}
-
-header p{
-color:#ddd;
+    font-family:Arial,sans-serif;
+    margin:0;
+    padding:15px;
+    background:#f5f5f5;
 }
 
 .container{
-width:95%;
-max-width:1200px;
-margin:auto;
-padding:20px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
 }
 
-.menu-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:15px;
+h1{
+    text-align:center;
+    color:#ff6600;
 }
 
-.card{
-background:#122b5c;
-padding:15px;
-border-radius:15px;
-text-align:center;
-box-shadow:0 3px 10px rgba(0,0,0,.3);
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    box-sizing:border-box;
 }
 
-.card img{
-width:100%;
-height:150px;
-object-fit:cover;
-border-radius:10px;
-margin-bottom:10px;
-}
-
-.card h3{
-margin-bottom:8px;
-}
-
-.card p{
-color:#ffc107;
-font-weight:bold;
-margin-bottom:10px;
-}
-
-button{
-background:#ffc107;
-border:none;
-padding:10px;
-width:100%;
-border-radius:10px;
-font-weight:bold;
-cursor:pointer;
-}
-
-button:hover{
-background:#ff9800;
-}
-
-.cart{
-margin-top:30px;
-background:#122b5c;
-padding:20px;
-border-radius:15px;
-}
-
-.cart h2{
-margin-bottom:15px;
-}
-
-.cart-item{
-display:flex;
-justify-content:space-between;
-margin:8px 0;
+label{
+    display:block;
+    margin:8px 0;
 }
 
 .total{
-margin-top:15px;
-font-size:22px;
-color:#00ff99;
-font-weight:bold;
+    font-size:22px;
+    font-weight:bold;
+    text-align:center;
+    color:#ff6600;
+    margin:15px 0;
 }
 
-.form{
-margin-top:20px;
-}
-
-.form input,
-.form textarea,
-.form select{
-width:100%;
-padding:10px;
-margin-top:8px;
-margin-bottom:12px;
-border:none;
-border-radius:8px;
-}
-
-.checkout{
-margin-top:15px;
-background:#25D366;
-color:white;
-font-size:18px;
+button{
+    width:100%;
+    padding:15px;
+    background:#25D366;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
 }
 </style>
 </head>
-
 <body>
-
-<header>
-<h1>🔥 JASTIP MIE GACOAN 🔥</h1>
-<p>Area Se-Cikarang</p>
-</header>
 
 <div class="container">
 
-<h2 style="margin-bottom:15px;">Menu</h2>
+<h1>🔥 JASTIP MIE GACOAN 🔥</h1>
 
-<div class="menu-grid">
+<input type="text" id="nama" placeholder="Nama Lengkap">
 
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Mie Suit</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Mie Suit',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Mie Hompimpa Lv 0-5</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Mie Hompimpa Lv 0-5',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Mie Hompimpa Lv 6-8</h3>
-<p>Rp17.000</p>
-<button onclick="addCart('Mie Hompimpa Lv 6-8',17000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Mie Gacoan Lv 0-5</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Mie Gacoan Lv 0-5',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Mie Gacoan Lv 6-8</h3>
-<p>Rp17.000</p>
-<button onclick="addCart('Mie Gacoan Lv 6-8',17000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Udang Keju</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Udang Keju',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Udang Rambutan</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Udang Rambutan',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Lumpia Udang</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Lumpia Udang',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Siomay</h3>
-<p>Rp15.000</p>
-<button onclick="addCart('Siomay',15000)">Tambah</button>
-</div>
-
-<div class="card">
-<img src="https://via.placeholder.com/300x200">
-<h3>Es Teh</h3>
-<p>Rp8.000</p>
-<button onclick="addCart('Es Teh',8000)">Tambah</button>
-</div>
-
-</div>
-
-<div class="cart">
-
-<h2>🛒 Keranjang</h2>
-
-<div id="cart-list"></div>
-
-<div class="total" id="total">
-Total: Rp0
-</div>
-
-<div class="form">
-
-<input type="text" id="nama" placeholder="Nama">
-
-<input type="text" id="wa" placeholder="Nomor WhatsApp">
-
-<textarea id="alamat" placeholder="Alamat"></textarea>
-
-<select id="wilayah">
-<option>Cikarang Utara</option>
-<option>Cikarang Timur</option>
-<option>Cikarang Barat</option>
-<option>Cikarang Selatan</option>
+<select id="asal" onchange="updateDesa()">
+<option value="">Pilih Kecamatan</option>
+<option value="timur">Cikarang Timur</option>
+<option value="utara">Cikarang Utara</option>
+<option value="selatan">Cikarang Selatan</option>
+<option value="barat">Cikarang Barat</option>
 </select>
 
-<button class="checkout" onclick="checkout()">
-Checkout WhatsApp
+<select id="desa">
+<option value="">Pilih Desa/Kelurahan</option>
+</select>
+
+<p>
+📍 Untuk lokasi yang lebih tepat, silakan kirim Sherlock setelah checkout.
+</p>
+
+<h3>Pilih Menu</h3>
+
+<label><input type="checkbox" class="menu" data-nama="Mie Suit" value="15000"> Mie Suit - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Mie Hompimpa Lv 0-5" value="15000"> Mie Hompimpa Lv 0-5 - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Mie Hompimpa Lv 6-8" value="17000"> Mie Hompimpa Lv 6-8 - Rp17.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Mie Gacoan Lv 0-5" value="15000"> Mie Gacoan Lv 0-5 - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Mie Gacoan Lv 6-8" value="17000"> Mie Gacoan Lv 6-8 - Rp17.000</label>
+
+<h3>Pilih Menu Tambahan</h3>
+
+<label><input type="checkbox" class="menu" data-nama="Udang Keju" value="15000"> Udang Keju - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Udang Rambutan" value="15000"> Udang Rambutan - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Lumpia Udang" value="15000"> Lumpia Udang - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Siomay" value="15000"> Siomay - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Pangsit Goreng" value="15000"> Pangsit Goreng - Rp15.000</label>
+
+<h3>Pilih Menu Minuman</h3>
+
+<label><input type="checkbox" class="menu" data-nama="Gobak Sodor" value="15000"> Gobak Sodor - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Es Teklek" value="14000"> Es Teklek - Rp14.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Es Sluku Bathok" value="14000"> Es Sluku Bathok - Rp14.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Es Petak Umpet" value="15000"> Es Petak Umpet - Rp15.000</label>
+
+<label><input type="checkbox" class="menu" data-nama="Es Teh" value="8000"> Es Teh - Rp8.000</label>
+
+<h3>Pembayaran</h3>
+
+<label>
+<input type="radio" name="bayar" value="500" checked>
+COD (+Rp500)
+</label>
+
+<label>
+<input type="radio" name="bayar" value="0">
+QRIS (QRIS akan dikirim melalui WhatsApp)
+</label>
+
+<div class="total" id="total">
+Total: Rp500
+</div>
+
+<button onclick="pesanWA()">
+Pesan via WhatsApp
 </button>
-
-</div>
-
-</div>
 
 </div>
 
 <script>
 
-let cart=[];
+const dataDesa = {
 
-function addCart(nama,harga){
+timur:[
+"Cibatu",
+"Jatibaru",
+"Karangsari",
+"Sertajaya",
+"Tanjungbaru",
+"Tanjungsari",
+"Hegarmukti"
+],
 
-let item=cart.find(x=>x.nama===nama);
+utara:[
+"Karangraharja",
+"Karangasih",
+"Karangbaru",
+"Mekarmukti",
+"Simpangan",
+"Waluya"
+],
 
-if(item){
-item.qty++;
-}else{
-cart.push({
-nama:nama,
-harga:harga,
-qty:1
+selatan:[
+"Ciantra",
+"Pasirsari",
+"Serang",
+"Sukadami",
+"Sukaresmi"
+],
+
+barat:[
+"Danau Indah",
+"Gandamekar",
+"Gandasari",
+"Kalijaya",
+"Mekarwangi",
+"Telajung"
+]
+
+};
+
+function updateDesa(){
+
+let kecamatan = document.getElementById("asal").value;
+let desa = document.getElementById("desa");
+
+desa.innerHTML =
+'<option value="">Pilih Desa/Kelurahan</option>';
+
+if(dataDesa[kecamatan]){
+
+dataDesa[kecamatan].forEach(function(item){
+
+let option = document.createElement("option");
+
+option.value = item;
+option.text = item;
+
+desa.appendChild(option);
+
 });
+
 }
 
-renderCart();
 }
 
-function renderCart(){
-
-let list=document.getElementById("cart-list");
-let total=0;
-
-list.innerHTML="";
-
-cart.forEach(item=>{
-
-total += item.harga*item.qty;
-
-list.innerHTML += `
-<div class="cart-item">
-<span>${item.nama} x${item.qty}</span>
-<span>Rp${(item.harga*item.qty).toLocaleString('id-ID')}</span>
-</div>
-`;
-
+document.querySelectorAll(".menu").forEach(item=>{
+item.addEventListener("change",hitung);
 });
 
-document.getElementById("total").innerHTML=
+document.querySelectorAll('input[name="bayar"]').forEach(item=>{
+item.addEventListener("change",hitung);
+});
+
+function hitung(){
+
+let total = 0;
+
+document.querySelectorAll(".menu:checked").forEach(item=>{
+total += parseInt(item.value);
+});
+
+let admin =
+parseInt(document.querySelector('input[name="bayar"]:checked').value);
+
+total += admin;
+
+document.getElementById("total").innerHTML =
 "Total: Rp"+total.toLocaleString("id-ID");
+
 }
 
-function checkout(){
+function pesanWA(){
 
-let nama=document.getElementById("nama").value;
-let wa=document.getElementById("wa").value;
-let alamat=document.getElementById("alamat").value;
-let wilayah=document.getElementById("wilayah").value;
+let nama = document.getElementById("nama").value;
 
-let total=0;
+let asalSelect = document.getElementById("asal");
+let kecamatan =
+asalSelect.options[asalSelect.selectedIndex].text;
 
-let pesan=
-`Halo Kak, saya ingin order.%0A%0A`;
+let desa = document.getElementById("desa").value;
 
-pesan += `Nama: ${nama}%0A`;
-pesan += `WA: ${wa}%0A`;
-pesan += `Wilayah: ${wilayah}%0A`;
-pesan += `Alamat: ${alamat}%0A%0A`;
+let daftar = "";
+let subtotal = 0;
 
-pesan += `Pesanan:%0A`;
+document.querySelectorAll(".menu:checked").forEach(item=>{
 
-cart.forEach(item=>{
+daftar += "• "+item.dataset.nama+"%0A";
 
-pesan += `${item.nama} x${item.qty}%0A`;
-total += item.harga*item.qty;
+subtotal += parseInt(item.value);
 
 });
 
-pesan += `%0ATotal: Rp${total.toLocaleString('id-ID')}`;
+if(daftar==""){
+alert("Pilih minimal 1 menu!");
+return;
+}
+
+let admin =
+parseInt(document.querySelector('input[name="bayar"]:checked').value);
+
+let metode = admin==500 ? "COD" : "QRIS";
+
+let total = subtotal + admin;
+
+let pesan =
+"Halo Kak, saya ingin order.%0A%0A"+
+"Nama: "+nama+"%0A"+
+"Kecamatan: "+kecamatan+"%0A"+
+"Desa/Kelurahan: "+desa+"%0A"+
+"Lokasi detail akan saya kirim melalui Sherlock.%0A%0A"+
+"Pesanan:%0A"+
+daftar+
+"%0APembayaran: "+metode+
+"%0ATotal: Rp"+total.toLocaleString("id-ID");
+
+if(metode=="QRIS"){
+pesan += "%0A%0AMohon kirim QRIS.";
+}
 
 window.open(
 "https://wa.me/6283890893759?text="+pesan,
@@ -333,6 +284,8 @@ window.open(
 );
 
 }
+
+hitung();
 
 </script>
 
